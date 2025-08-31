@@ -1,2 +1,2 @@
 # My-Favorite-Users
-@piercetheevilll and @tunnerok
+@piercetheveilll and @tunnerok
